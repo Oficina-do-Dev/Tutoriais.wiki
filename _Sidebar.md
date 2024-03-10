@@ -1,3 +1,0 @@
-- WordPress
-- Magento 1
-- Magento 2
